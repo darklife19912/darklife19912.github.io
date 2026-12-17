@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.giapha.dongho",
+      "sha256_cert_fingerprints": [
+        "E8:2A:5B:84:C3:D6:45:C8:B5:F1:67:9D:3E:B5:BB:B1:A9:39:18:03:AE:26:B5:D6:59:12:3F:F6:DE:DB:FB:FB"
+      ]
+    }
+  }
+]
